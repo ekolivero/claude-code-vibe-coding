@@ -1,5 +1,5 @@
 import { auth } from "@/lib/auth";
-import { extractReceiptData } from "@/lib/openai";
+import { extractReceiptData } from "@/lib/ocr";
 import { NextResponse } from "next/server";
 
 export async function POST(req: Request) {
